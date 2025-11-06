@@ -1,0 +1,87 @@
+</style>
+</head>
+<body>
+  <div class="contenedor">
+
+    <nav>
+      <a href="#portada">Inicio</a>
+      <a href="#acerca">Acerca</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#educacion">Educación</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+
+    <section id="portada">
+      <p>Hola, soy Pia y te doy la bienvenida a mi CV digital. Soy estudiante de Tecnicatura Universitaria en Informática y estoy en búsqueda de oportunidades que me permitan aplicar mis conocimientos, crecer profesionalmente y colaborar en proyectos tecnológicos.</p>
+      <h1>Avila Maria Pia</h1>
+      <p><i class="fas fa-laptop-code"></i> Estudiante de Tecnicatura Universitaria en Informática</p>
+    </section>
+
+    <section id="acerca">
+      <div class="left">
+        <img src="https://i.postimg.cc/rws4VgJj/20240416-124444-01.jpg" alt="Foto de Avila Maria Pia">
+      </div>
+      <div class="right">
+        <p>
+          Soy una persona apasionada por la tecnología y el aprendizaje constante. Me motiva descubrir nuevas herramientas digitales y aplicarlas en proyectos que mejoren la vida de las personas. Busco crecer profesionalmente en el ámbito de la informática y seguir ampliando mis conocimientos.
+        </p>
+      </div>
+    </section>
+    
+    <section id="habilidades">
+  <h2><i class="fas fa-tools"></i> Habilidades</h2>
+  <div class="habilidad-box">
+    <div>
+      <i class="fas fa-code fa-2x"></i>
+      <p>Programación</p>
+      <img src="https://i.postimg.cc/3wK9NHW4/Diseno-sin-titulo-3.png" alt="Programación">
+    </div>
+    <div>
+      <i class="fas fa-file-word fa-2x"></i>
+      <p>Ofimática</p>
+      <img src="https://i.postimg.cc/Xv7hh5fH/Diseno-sin-titulo-4.png" alt="Ofimática">
+    </div>
+    <div>
+      <i class="fas fa-language fa-2x"></i>
+      <p>Inglés</p>
+      <img src="https://i.postimg.cc/BnyQQJmD/httpsgqr-sh8bk-L.png" alt="Inglés">
+    </div>
+  </div>
+</section>
+
+    <section id="experiencia">
+      <h2><i class="fas fa-briefcase"></i> Experiencia</h2>
+      <div class="exp"><i class="fas fa-book-reader"></i> Voluntaria en Biblioteca Vecinitos Lectores</div>
+      <div class="exp"><i class="fas fa-paint-brush"></i> Maquilladora Profesional</div>
+      <div class="exp"><i class="fas fa-laptop"></i> Proyectos Académicos de Informática</div>
+    </section>
+
+    <section id="educacion">
+      <h2><i class="fas fa-graduation-cap"></i> Educación</h2>
+      <p><strong>Tecnicatura Universitaria en Informática</strong> – Universidad Nacional de La Rioja (En curso)</p>
+    </section>
+
+    <section id="contacto">
+      <h2><i class="fas fa-envelope"></i> Contacto</h2>
+      <p><i class="fas fa-map-marker-alt"></i> Capital, La Rioja</p>
+      <p><i class="fas fa-envelope"></i> avilamariapia@gmail.com</p>
+      <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/piaavila" target="_blank">@piaavila</a></p>
+
+      <form>
+        <input type="text" placeholder="Tu nombre" required>
+        <input type="email" placeholder="Tu email" required>
+        <textarea placeholder="Tu mensaje" rows="5" required></textarea>
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <section id="final">Gracias por visitar mi CV 💻</section>
+
+    <footer>© 2025 Avila Maria Pia</footer>
+
+  </div>
+</body>
+</html>
+
+
